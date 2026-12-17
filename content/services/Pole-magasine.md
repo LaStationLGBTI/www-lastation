@@ -6,7 +6,7 @@ featured: true
 weight: 7
 ---
 
-***[Les différents numéros de *Paroles Queer* sont disponibles ici.](https://gofile.me/3WTdp/4ZLsss5cq)***
+***[Les différents numéros du magasine *Paroles Queer* sont disponibles ici.](https://gofile.me/3WTdp/4ZLsss5cq)***
 
 *PQ* est une revue consacrée aux expériences, aux réflexions et aux cultures LGBTQIA+. Elle propose un espace pour publier des textes, des témoignages, des analyses et des créations qui prennent pour point de départ les réalités vécues par les personnes queer.  
 La revue s’inscrit dans l’histoire et les activités de La Station LGBTQIA+, tout en constituant un espace éditorial propre et indépendant de La Station. Elle souhaite contribuer à faire connaître la diversité des parcours, des engagements et des formes d’expression qui traversent les communautés LGBTQIA+, à Strasbourg comme ailleurs.  
