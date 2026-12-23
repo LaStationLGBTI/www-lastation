@@ -1,6 +1,6 @@
 ---
 title: 'Infos pratiques'
-date: 2018-02-22T17:01:34+07:00
+date: 2026-12-23T18:58:34+01:00
 layout: contact
 menu: 'main'
 ---
@@ -15,7 +15,7 @@ cathédrale, au 7 rue des écrivains, 67000 Strasbourg, aux horaires suivants :
 | Mercredi      | 16:00 – 20:00                 |
 | Jeudi         | 16:00 – 20:00                 |
 | Vendredi      | 16:00 – 20:00                 |
-| Samedi        | 10:00 - 13:00 14:00 – 19:00   |
+| Samedi        | 14:00 – 19:00                 |
 | Dimanche      | Fermé                         |
 
 
