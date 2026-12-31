@@ -1,6 +1,6 @@
 ---
 title: 'Infos pratiques'
-date: 2026-12-23T18:58:34+01:00
+date: 2026-12-31T18:58:34+01:00
 layout: contact
 menu: 'main'
 ---
